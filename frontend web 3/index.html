@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Almacén</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/config.js"></script>
+    <script type="module" src="js/login.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Iniciar Sesión</h1>
+
+    <form id="loginForm">
+
+        <label>Usuario</label>
+
+        <input
+            type="text"
+            id="user"
+            placeholder="Ingrese usuario"
+            required
+        >
+
+        <label>Contraseña</label>
+
+        <input
+            type="password"
+            id="pass"
+            placeholder="Ingrese contraseña"
+            required
+        >
+
+        <button type="submit">
+            Ingresar
+        </button>
+
+    </form>
+
+    <p id="mensaje"></p>
+
+</div>
+
+</body>
+</html>

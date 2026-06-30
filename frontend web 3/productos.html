@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/config.js"></script>
+
+    <script type="module" src="js/productos.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Productos</h1>
+
+<button id="logout">Cerrar sesión</button>
+
+<hr>
+
+<h2>Agregar producto</h2>
+
+<input id="descripcion" placeholder="Descripción">
+
+<input id="precio" type="number" placeholder="Precio">
+
+<input id="stock" type="number" placeholder="Stock">
+
+<input id="categoria" placeholder="Categoría">
+
+<button id="agregar">Agregar</button>
+
+<p id="mensaje"></p>
+
+<hr>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Descripción</th>
+
+<th>Precio</th>
+
+<th>Stock</th>
+
+<th>Categoría</th>
+
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tablaProductos">
+
+</tbody>
+
+</table>
+
+</div>
+
+</body>
+
+</html>
