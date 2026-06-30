@@ -17,14 +17,14 @@ Abrir index.html con Live Server.
 
 ## Seguridad implementada
 
-✔ Validaciones del lado del cliente.
+ Validaciones del lado del cliente.
 
-✔ Uso de textContent para evitar XSS.
+ Uso de textContent para evitar XSS.
 
-✔ Sin uso de innerHTML para contenido dinámico.
+ Sin uso de innerHTML para contenido dinámico.
 
-✔ JWT almacenado en sessionStorage.
+ JWT almacenado en sessionStorage.
 
-✔ Manejo de errores.
+ Manejo de errores.
 
-✔ Código modular.
+ Código modular.
